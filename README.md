@@ -30,6 +30,14 @@ RQ: Ce que ce script fait de plus que l'outil de nettoyage implanté à Yunohost
 . Suppression des logs d'opérations YunoHost par âge.
 . Confirmations graduées, mode simulation, journal de ce qui a été fait, récapitulatif final.
 
+Suppression du script:
+
+    sudo rm -f /usr/local/sbin/yunoclean /usr/local/sbin/yunohost-cleanup
+
+Pour effacer aussi son journal:
+    
+    sudo rm -f /var/log/yunohost-cleanup.log.
+
 # [EN] PurgeYunohost
 Purge and clean your Yunohost instance with this ready-to-install .deb file:
 
