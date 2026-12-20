@@ -11,7 +11,8 @@ Téléchargez le script sur votre serveur :
 
 Lancez le script :
 
-    ./yunoclean.sh
+    sudo yunoclean --dry-run   # simulation en premier
+    sudo yunoclean
 
 Le script sera installé dans /usr/local/bin/nettoyage-yunohost.
 
