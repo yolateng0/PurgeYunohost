@@ -15,6 +15,13 @@ Lancez le script :
 
 Le script sera installé dans /usr/local/bin/nettoyage-yunohost.
 
+Trois niveaux de prompt, le choix par défaut est toujours « non ».
+
+Niveau	Apparence	Réponse attendue
+Question (cyan)	action courante	y ou N
+Caution (jaune)	des données ou de la config seront supprimées	y ou N
+CRITICAL (rouge)	irréversible	taper yes en entier
+
 # [EN] PurgeYunohost
 Purge and clean your Yunohost instance with this ready-to-install .deb file:
 
