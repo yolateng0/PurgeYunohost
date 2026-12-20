@@ -6,7 +6,7 @@ fichier `.deb` prêt à être installé sur votre instance Yunohost :
 
 Téléchargez le script sur votre serveur :
 
-    wget https://github.com/yolateng0/PurgeYunohost/releases/download/yunohost/nettoyage-yunohost_1.0_all.deb
+    wget https://github.com/yolateng0/PurgeYunohost/releases/download/yunohost/nettoyage-yunohost_2.0_all.deb
     chmod +x install-nettoyage-yunohost.sh
 
 Lancez le script :
@@ -28,8 +28,8 @@ Purge and clean your Yunohost instance with this ready-to-install .deb file:
 📌 Instructions
 Download the script to your server:
 
-    wget https://github.com/yolateng0/PurgeYunohost/releases/download/yunohost/nettoyage-yunohost_1.0_all.deb
-chmod +x install-nettoyage-yunohost.sh
+    wget https://github.com/yolateng0/PurgeYunohost/releases/download/yunohost/nettoyage-yunohost_2.0_all.deb
+    chmod +x install-nettoyage-yunohost.sh
 
 Run the script:
 
