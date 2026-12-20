@@ -23,6 +23,13 @@ Question (cyan)	action courante	y ou N
 Caution (jaune)	des données ou de la config seront supprimées	y ou N
 CRITICAL (rouge)	irréversible	taper yes en entier
 
+RQ: Ce que ce script fait de plus que l'outil de nettoyage implanté à Yunohost de base :
+. Suppression des anciens noyaux (l'outil officiel ne semble pas s'en charger : sur le forum, des utilisateurs ont dû passer par apt autoremove --purge pour libérer /boot).
+. Purge des paquets rc, avec le filtre --rc-filter.
+. Rétention des sauvegardes (--keep-backups) et vérification qu'une sauvegarde récente existe avant de nettoyer.
+. Suppression des logs d'opérations YunoHost par âge.
+. Confirmations graduées, mode simulation, journal de ce qui a été fait, récapitulatif final.
+
 # [EN] PurgeYunohost
 Purge and clean your Yunohost instance with this ready-to-install .deb file:
 
