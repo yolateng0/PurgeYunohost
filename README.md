@@ -44,13 +44,26 @@ Purge and clean your Yunohost instance with this ready-to-install .deb file:
 📌 Instructions
 Download the script to your server:
 
-    wget https://github.com/yolateng0/PurgeYunohost/releases/download/yunohost/nettoyage-yunohost_2.0_all.deb
-    chmod +x install-nettoyage-yunohost.sh
+    sudo curl -fsSL -o /usr/local/sbin/yunohost-cleanup \
+    https://github.com/yolateng0/PurgeYunohost/raw/refs/heads/main/script
+    sudo chmod 755 /usr/local/sbin/yunohost-cleanup
+
 
 Run the script:
 
-    ./install-nettoyage-yunohost.sh
+    .sudo yunoclean.sh --dry-run   # simulation en premier
+    sudo yunoclean.sh
 
-The script will be installed in /usr/local/bin/nettoyage-yunohost.
+The script will be installed in /usr/local/bin/
+
+Remove script:
+
+    sudo rm -f /usr/local/sbin/yunoclean /usr/local/sbin/yunohost-cleanup
+
+Remove logs script:
+    
+    sudo rm -f /var/log/yunohost-cleanup.log.
+
+
 
 
